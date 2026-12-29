@@ -13,7 +13,7 @@ import ciliosDepois from "@/assets/fotos/cilios-depois.webp";
 export type Photo = { src: StaticImageData; title: string; alt: string; post?: string };
 
 export const gallery: Photo[] = [
-  { src: olharNatural, title: "Sobrancelhas de fios aparentes", alt: "Rosto de perto, com sobrancelhas cheias e fios bem definidos." },
+  { src: olharNatural, title: "Sobrancelhas naturais", alt: "Rosto de perto, com sobrancelhas cheias e fios bem definidos." },
   { src: laminationTintura, title: "Brow lamination e tintura", alt: "Rosto de frente, com as sobrancelhas preenchidas e os fios penteados para cima.", post: "p/Da1NaEGjXm7" },
   { src: design, title: "Design de sobrancelhas", alt: "Cliente de cabelo cacheado, com sobrancelhas de desenho natural.", post: "reel/DesLtV6RXLS" },
   { src: laminationMicro, title: "Brow lamination com micropigmentação", alt: "Cliente de cabelo liso, com sobrancelhas definidas e fios alinhados.", post: "reel/DYlIBDqBpYP" },
@@ -21,6 +21,6 @@ export const gallery: Photo[] = [
 ];
 
 export const cases = [
-  { id: "sobrancelha", name: "Sobrancelha", before: sobrancelhaAntes, after: sobrancelhaDepois, alt: "sobrancelha vista de perto" },
-  { id: "cilios", name: "Cílios, lash lifting", before: ciliosAntes, after: ciliosDepois, alt: "cílios vistos de perto" },
+  { id: "sobrancelha", name: "Sobrancelhas", before: sobrancelhaAntes, after: sobrancelhaDepois, alt: "sobrancelha vista de perto" },
+  { id: "cilios", name: "Lash lifting", before: ciliosAntes, after: ciliosDepois, alt: "cílios vistos de perto" },
 ] as const;

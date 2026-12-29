@@ -122,12 +122,12 @@ function Panel({ close, form, setForm }: { close: () => void; form: Form; setFor
         className="absolute inset-y-0 right-0 flex w-full max-w-xl flex-col overflow-y-auto overscroll-contain bg-rosa"
         initial={{ x: "100%" }} animate={{ x: 0 }} exit={{ x: "100%" }} transition={{ duration: 0.65, ease: EASE }}>
         <div className="flex items-start justify-between gap-6 px-6 pb-4 pt-6 sm:px-10 sm:pt-9">
-          <h2 id="triagem-titulo" className="display text-6xl">Seu horário</h2>
+          <h2 id="triagem-titulo" className="display text-5xl sm:text-6xl">Agendamento</h2>
           <button type="button" onClick={close} className="link min-h-11 px-1">Fechar</button>
         </div>
         <form noValidate onSubmit={submit} className="flex flex-1 flex-col gap-8 px-6 pb-8 sm:px-10">
           <fieldset>
-            <legend className="mb-3 font-medium">O que você quer fazer?</legend>
+            <legend className="mb-3 font-medium">Procedimento de interesse</legend>
             <div className="grid sm:grid-cols-2 sm:gap-x-6">
               {[{ id: null, name: "Quero orientação" }, ...services].map((s) => (
                 <label key={s.id ?? "x"} className="flex min-h-11 cursor-pointer items-center gap-3 border-b border-espresso/15 has-focus-visible:outline-2">
@@ -140,16 +140,16 @@ function Panel({ close, form, setForm }: { close: () => void; form: Form; setFor
               ))}
             </div>
           </fieldset>
-          <Choice legend="Você já se atendeu com a Liliane?" name="perfil" options={profiles} value={form.profile} onChange={(profile) => set({ profile })} />
-          <Choice legend="Melhor período" name="periodo" options={periods} value={form.period} onChange={(period) => set({ period })} />
+          <Choice legend="Você já é cliente da clínica?" name="perfil" options={profiles} value={form.profile} onChange={(profile) => set({ profile })} />
+          <Choice legend="Período de preferência" name="periodo" options={periods} value={form.period} onChange={(period) => set({ period })} />
           <div>
-            <label htmlFor="nome" className="font-medium">Seu nome</label>
+            <label htmlFor="nome" className="font-medium">Nome completo</label>
             <input ref={nameRef} id="nome" autoComplete="name" className="field" value={form.name} aria-invalid={error} aria-describedby={error ? "nome-erro" : undefined}
               onChange={(e) => { set({ name: e.target.value }); setError(false); }} />
-            {error && <p id="nome-erro" role="alert" className="mt-2 text-sm font-medium text-[#9c2f42]">Escreva seu nome para a Liliane saber com quem fala.</p>}
+            {error && <p id="nome-erro" role="alert" className="mt-2 text-sm font-medium text-[#9c2f42]">Informe seu nome para continuar.</p>}
           </div>
           <div>
-            <label htmlFor="objetivo" className="font-medium">O que incomoda ou o que você espera <span className="font-normal text-cafe">(opcional)</span></label>
+            <label htmlFor="objetivo" className="font-medium">Observações <span className="font-normal text-cafe">(opcional)</span></label>
             <textarea id="objetivo" rows={2} maxLength={400} className="field resize-none" value={form.goal} onChange={(e) => set({ goal: e.target.value })} />
           </div>
           <div className="mt-auto rounded-[1.75rem] bg-rosa-2 p-5 sm:p-6">
@@ -158,7 +158,7 @@ function Panel({ close, form, setForm }: { close: () => void; form: Form; setFor
                 <div key={k} className="contents"><dt className="text-cafe">{k}</dt><dd className="min-w-0 break-words">{v}</dd></div>
               ))}
             </dl>
-            <button type="submit" className="cta mt-5 w-full">Enviar pelo WhatsApp</button>
+            <button type="submit" className="cta mt-5 w-full">Enviar solicitação pelo WhatsApp</button>
           </div>
         </form>
       </motion.div>

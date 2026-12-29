@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import type { MotionValue } from "framer-motion";
 import { useRef } from "react";
 
-const PHRASE = "Cada rosto já traz a linha certa. O trabalho da Liliane é encontrar essa linha, reforçar o que é seu e parar antes do excesso.";
+const PHRASE = "Cada rosto tem proporções únicas. Por isso, todo atendimento começa com uma avaliação individual, para realçar a sua beleza com equilíbrio e naturalidade.";
 
 function Word({ word, range, progress }: { word: string; range: [number, number]; progress: MotionValue<number> }) {
   const opacity = useTransform(progress, range, [0.16, 1]);

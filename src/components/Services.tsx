@@ -27,8 +27,8 @@ function Option({ s, on, toggle }: { s: Service; on: boolean; toggle: () => void
               initial={{ height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.5, ease: EASE }}>
               <div className="px-6 pb-6">
                 <p className="leading-relaxed">{s.scope}</p>
-                <p className="mt-3 leading-relaxed"><b className="font-semibold">Para </b>{s.forWhom.charAt(0).toLowerCase() + s.forWhom.slice(1)}</p>
-                <div className="mt-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-3"><BookButton service={s.id} className="cta-inv !min-h-11 !px-6 !py-2">Marcar<span className="sr-only"> {s.name.toLowerCase()}</span></BookButton><p className="meta">{s.duration}, a partir de {s.price}</p></div>
+                <p className="mt-3 leading-relaxed"><b className="font-semibold">Indicado para </b>{s.forWhom}</p>
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-3"><BookButton service={s.id} className="cta-inv !min-h-11 !px-6 !py-2">Agendar<span className="sr-only"> {s.name.toLowerCase()}</span></BookButton><p className="meta">{s.duration}, a partir de {s.price}</p></div>
               </div>
             </motion.div>
           )}
@@ -54,8 +54,8 @@ export function Services() {
   return (
     <section id="procedimentos" className="wrap py-24 lg:py-36">
       <div className="mx-auto max-w-[60rem] text-center">
-        <MaskTitle className="text-[clamp(3.2rem,7vw,7rem)]" lines={[{ text: "O que vamos fazer hoje?" }]} />
-        <p className="mx-auto mt-5 max-w-[30rem] text-lg leading-relaxed text-cafe">Toque em um procedimento para ver como funciona. A escolha já vai marcada no seu pedido.</p>
+        <MaskTitle className="text-[clamp(3.2rem,7vw,7rem)]" lines={[{ text: "Nossos procedimentos" }]} />
+        <p className="mx-auto mt-5 max-w-[34rem] text-balance text-lg leading-relaxed text-cafe">Tratamentos para o olhar e para a pele. Selecione uma opção para conhecer a técnica, a indicação, a duração e o valor.</p>
       </div>
       <div ref={ref} className="mt-14 grid gap-12 lg:mt-20 lg:grid-cols-[1fr_minmax(20rem,28rem)_1fr] lg:gap-8 xl:gap-12">
         {group("Olhar", "")}

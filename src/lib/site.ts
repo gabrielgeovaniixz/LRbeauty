@@ -33,72 +33,72 @@ export const site = {
 export const services: Service[] = [
   {
     id: "design", name: "Design de sobrancelhas", group: "Olhar", duration: "45 min", price: "R$ 90",
-    scope: "Mapeamento facial visagista para encontrar o formato que acompanha a simetria do seu olhar.",
-    forWhom: "Quem quer definir o formato ou corrigir um desenho que perdeu a proporção.",
+    scope: "Mapeamento facial para definir o formato, a espessura e o arco que valorizam a harmonia do seu rosto.",
+    forWhom: "quem deseja definir o desenho ou corrigir a proporção das sobrancelhas.",
     details: ["Medidas tiradas no seu rosto", "Desenho aprovado antes de começar"],
   },
   {
     id: "henna", name: "Design com henna", group: "Olhar", duration: "50 min", price: "R$ 110",
-    scope: "O mesmo mapeamento do design, com pigmentação temporária para preencher e marcar o contorno.",
-    forWhom: "Quem tem falhas leves ou quer mais definição sem um procedimento duradouro.",
+    scope: "Design completo com aplicação de henna, que preenche falhas e realça o contorno com pigmentação temporária.",
+    forWhom: "quem tem falhas leves ou prefere sobrancelhas mais marcadas, sem um procedimento de longa duração.",
     details: ["Pigmentação temporária", "Preenchimento ajustado ao seu tom"],
   },
   {
     id: "lamination", name: "Brow lamination", group: "Olhar", duration: "1h", price: "R$ 180",
-    scope: "Alinhamento e nutrição dos fios, que passam a aceitar o penteado para cima.",
-    forWhom: "Quem tem fios rebeldes ou busca volume usando a própria sobrancelha.",
+    scope: "Técnica que alinha e nutre os fios, proporcionando volume, direção e aspecto de sobrancelhas mais cheias.",
+    forWhom: "fios rebeldes, desalinhados ou com crescimento irregular.",
     details: ["Sem pigmento na pele", "Volume com fios naturais"],
   },
   {
     id: "micro", name: "Micropigmentação", group: "Olhar", duration: "2h30", price: "R$ 490",
-    scope: "Nanoblading: fios desenhados um a um para corrigir falhas e devolver densidade.",
-    forWhom: "Quem tem falhas permanentes ou quer acordar com a sobrancelha pronta.",
+    scope: "Técnica nanoblading, com fios desenhados um a um para corrigir falhas e devolver densidade com aspecto natural.",
+    forWhom: "quem tem falhas permanentes ou busca um resultado de longa duração.",
     details: ["Anestésico tópico antes e durante", "Duração média de 8 a 18 meses, conforme a pele"],
   },
   {
     id: "limpeza", name: "Limpeza de pele profunda", group: "Pele", duration: "1h30", price: "R$ 220",
-    scope: "Remoção de cravos, impurezas e células mortas com peeling de diamante e vapor de ozônio.",
-    forWhom: "Quem sente a pele congestionada, áspera ou com cravos aparentes.",
+    scope: "Remoção de cravos, impurezas e células mortas, com peeling de diamante e vapor de ozônio.",
+    forWhom: "peles com cravos, textura irregular ou excesso de oleosidade.",
     details: ["Peeling de diamante", "Intervalo sugerido de 30 a 40 dias"],
   },
   {
     id: "hidratacao", name: "Hidratação facial", group: "Pele", duration: "50 min", price: "R$ 190",
-    scope: "Reposição de água na pele com ácido hialurônico de alta absorção.",
-    forWhom: "Quem percebe repuxamento, opacidade ou maquiagem que craquela.",
+    scope: "Tratamento com ácido hialurônico de alta absorção, que repõe a água da pele e melhora o viço e a maciez.",
+    forWhom: "peles ressecadas, opacas ou com sensação de repuxamento.",
     details: ["Ácido hialurônico", "Sessão curta, sem descamação mecânica"],
   },
   {
     id: "revitalizacao", name: "Revitalização facial", group: "Pele", duration: "1h15", price: "R$ 260",
-    scope: "Protocolo com peptídeos e vitaminas voltado à firmeza e à elasticidade.",
-    forWhom: "Quem nota os primeiros sinais de perda de viço e sustentação.",
+    scope: "Protocolo com peptídeos e vitaminas, voltado à firmeza, à elasticidade e à luminosidade da pele.",
+    forWhom: "peles com os primeiros sinais de flacidez ou perda de viço.",
     details: ["Peptídeos e vitaminas", "Avaliação da pele antes do protocolo"],
   },
   {
     id: "spa", name: "Spa facial", group: "Pele", duration: "1h45", price: "R$ 320",
-    scope: "Drenagem linfática facial, máscara de ouro e aromaterapia em uma única sessão.",
-    forWhom: "Quem quer cuidar da pele e, no mesmo horário, desligar.",
+    scope: "Sessão completa com drenagem linfática facial, máscara de ouro e aromaterapia.",
+    forWhom: "quem deseja unir o cuidado com a pele a um momento de relaxamento.",
     details: ["Drenagem linfática facial", "Máscara e aromaterapia"],
   },
 ];
 
 /** Resumo do que a própria Liliane conta no Instagram (publicação DPHM5zSjRHZ e bio do perfil). */
 export const about = {
-  lead: "Liliane entrou na estética em 2018, pelas sobrancelhas.",
-  text: "Depois vieram os cursos de micropigmentação e a limpeza de pele. Hoje ela atende no próprio espaço, no Riacho Fundo I, e forma novas profissionais da área.",
-  facts: [["Na estética desde", "2018"], ["Atendimentos", "mais de 3 mil"], ["Especialidades", "sobrancelhas e pele"]],
+  lead: "Especialista em sobrancelhas e estética facial, com atuação na área desde 2018.",
+  text: "Liliane iniciou a carreira com o design de sobrancelhas e ampliou sua formação em micropigmentação e limpeza de pele. Hoje atende em espaço próprio, no Riacho Fundo I, e também forma novas profissionais da estética.",
+  facts: [["Atuação na estética", "desde 2018"], ["Atendimentos realizados", "mais de 3 mil"], ["Especialidades", "sobrancelhas e pele"]],
 } as const;
 
 export const steps = [
-  { name: "Avaliação", text: "Análise da pele, da simetria facial e do que você espera. É aqui que as medidas são tiradas." },
-  { name: "Desenho", text: "Definição da técnica e pré-visualização do formato, que só segue adiante com a sua aprovação." },
-  { name: "Execução", text: "Aplicação minuciosa, fio a fio quando a técnica pede, em sessão reservada para você." },
-  { name: "Cuidado", text: "Orientações para os dias seguintes, para o resultado assentar e durar o que deve durar." },
+  { name: "Avaliação", text: "Análise da pele, das proporções do rosto e dos seus objetivos com o procedimento." },
+  { name: "Planejamento", text: "Escolha da técnica mais indicada e apresentação do desenho, que só é executado com a sua aprovação." },
+  { name: "Procedimento", text: "Execução cuidadosa e precisa, em sessão reservada para o seu atendimento." },
+  { name: "Pós-cuidado", text: "Orientações para os dias seguintes, que ajudam a preservar o resultado por mais tempo." },
 ] as const;
 
 export const faq = [
-  { q: "A micropigmentação dói?", a: "O procedimento usa anestésico tópico antes e durante a sessão para reduzir o desconforto. A sensibilidade varia de pessoa para pessoa." },
-  { q: "Quanto tempo ela dura?", a: "Em média de 8 a 18 meses. Peles oleosas tendem a perder o pigmento mais rápido, e os cuidados posteriores influenciam." },
-  { q: "De quanto em quanto tempo fazer limpeza de pele?", a: "O intervalo sugerido é de 30 a 40 dias, acompanhando a renovação da pele." },
+  { q: "A micropigmentação dói?", a: "É aplicado anestésico tópico antes e durante a sessão para reduzir o desconforto. A sensibilidade varia de pessoa para pessoa." },
+  { q: "Quanto tempo dura a micropigmentação?", a: "Em média, de 8 a 18 meses. A duração depende do tipo de pele e dos cuidados após o procedimento. Em peles oleosas, o pigmento tende a clarear mais rápido." },
+  { q: "Com que frequência devo fazer a limpeza de pele?", a: "O intervalo recomendado é de 30 a 40 dias, de acordo com o ciclo de renovação da pele." },
   { q: "Quais são as formas de pagamento?", a: "Cartão de crédito em até 6x sem juros, débito, dinheiro e PIX com 5% de desconto." },
 ] as const;
 
@@ -110,14 +110,14 @@ export type Triage = { service: ServiceId | null; profile: string; period: strin
 export function buildMessage(t: Triage) {
   const s = services.find((x) => x.id === t.service);
   return [
-    "Olá, Liliane. Gostaria de agendar um horário.",
+    "Olá, Liliane. Gostaria de agendar um atendimento.",
     "",
     `Procedimento: ${s ? s.name : "Quero orientação"}`,
     s ? `Referência: ${s.duration}, a partir de ${s.price}` : null,
     `Perfil: ${t.profile}`,
     `Período: ${t.period}`,
     `Nome: ${t.name.trim()}`,
-    t.goal.trim() ? `Objetivo: ${t.goal.trim()}` : null,
+    t.goal.trim() ? `Observações: ${t.goal.trim()}` : null,
   ].filter((l) => l !== null).join("\n");
 }
 

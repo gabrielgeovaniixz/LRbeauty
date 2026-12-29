@@ -22,7 +22,7 @@ export function Compare() {
         <div className="flex flex-col justify-between gap-10 lg:col-span-4">
           <div>
             <MaskTitle className="text-[clamp(3.4rem,6.4vw,6.5rem)]" lines={[{ text: "Antes" }, { text: "e depois" }]} />
-            <p className="mt-6 max-w-[22rem] text-lg leading-relaxed text-rosa-2">Escolha um caso e arraste a linha. Cada olhar responde de um jeito, e o resultado varia de pessoa para pessoa.</p>
+            <p className="mt-6 max-w-[22rem] text-lg leading-relaxed text-rosa-2">Selecione um procedimento e arraste a linha para comparar. Os resultados podem variar de pessoa para pessoa.</p>
           </div>
           <div className="flex flex-wrap gap-3 lg:flex-col lg:items-start">
             {cases.map((x, k) => (

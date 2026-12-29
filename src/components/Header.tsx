@@ -7,7 +7,7 @@ import { BookButton, useOverlay } from "./Booking";
 import { Logo } from "./Logo";
 import { EASE } from "./motion";
 
-const links = [["espaco", "Espaço"], ["procedimentos", "Procedimentos"], ["resultados", "Resultados"], ["atendimento", "Atendimento"], ["contato", "Contato"]] as const;
+const links = [["espaco", "A clínica"], ["procedimentos", "Procedimentos"], ["resultados", "Resultados"], ["atendimento", "Atendimento"], ["contato", "Contato"]] as const;
 
 export function Header() {
   const { scrollY, scrollYProgress } = useScroll();
@@ -38,7 +38,7 @@ export function Header() {
               </a>
             ))}
           </nav>
-          <BookButton className="!hidden !min-h-11 !px-6 !py-2 sm:!inline-flex">Marcar horário</BookButton>
+          <BookButton className="!hidden !min-h-11 !px-6 !py-2 sm:!inline-flex">Agendar horário</BookButton>
           <button id="menu-toggle" type="button" className="min-h-11 px-1 lg:hidden" aria-expanded={menu} aria-haspopup="dialog" onClick={() => setMenu(true)}>Menu</button>
         </div>
       </div>
@@ -47,7 +47,7 @@ export function Header() {
     </header>
     {/* Fora do header: o desfoque dele prenderia o position: fixed. */}
       <AnimatePresence>{solid && !menu && !["inicio", "procedimentos", "contato"].includes(active) && (
-        <motion.div className="fixed bottom-4 right-4 z-30 sm:hidden" initial={{ y: 90 }} animate={{ y: 0 }} exit={{ y: 90 }} transition={{ duration: 0.5, ease: EASE }}><BookButton className="shadow-[0_8px_24px_rgba(51,26,28,.28)]">Marcar horário</BookButton></motion.div>
+        <motion.div className="fixed bottom-4 right-4 z-30 sm:hidden" initial={{ y: 90 }} animate={{ y: 0 }} exit={{ y: 90 }} transition={{ duration: 0.5, ease: EASE }}><BookButton className="shadow-[0_8px_24px_rgba(51,26,28,.28)]">Agendar horário</BookButton></motion.div>
       )}</AnimatePresence>
   </>);
 }

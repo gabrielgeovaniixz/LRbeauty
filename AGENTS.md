@@ -1,6 +1,6 @@
 # Liliane Ramos Beauty Clinic
 
-Sobrancelhas e estética facial no Riacho Fundo I, DF. A ideia do site: **a clínica acende enquanto você entra**. A assinatura visual é a linha de LED da parede da recepção, traçada sobre a foto real (`src/lib/led.ts`, `src/components/Led.tsx`). Ela aparece na abertura, na sala, no contorno do espelho e nas etapas do atendimento.
+Sobrancelhas e estética facial no Riacho Fundo I, DF. Os textos são profissionais e diretos, com o vocabulário da estética: sem metáforas, trocadilhos ou frases de efeito (pedido do cliente). A assinatura visual é a linha de LED da parede da recepção, traçada sobre a foto real (`src/lib/led.ts`, `src/components/Led.tsx`). Ela aparece na abertura, na sala, no contorno do espelho e nas etapas do atendimento.
 
 ## Stack
 - Next.js (App Router), TypeScript, Tailwind CSS v4 e `framer-motion`.

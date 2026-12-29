@@ -9,8 +9,8 @@ const mono = DM_Mono({ subsets: ["latin"], weight: ["400"], variable: "--font-mo
 
 export const metadata: Metadata = {
   title: "Liliane Ramos Beauty Clinic | Sobrancelhas e estética facial no Riacho Fundo I, DF",
-  description: "Design de sobrancelhas, brow lamination, micropigmentação e cuidados com a pele no Riacho Fundo I, DF. O formato é medido no seu rosto e aprovado por você antes de começar.",
-  openGraph: { type: "website", locale: "pt_BR", siteName: "Liliane Ramos Beauty Clinic", title: "O desenho vem antes da pinça", description: "Sobrancelhas e estética facial no Riacho Fundo I, DF, com mapeamento do seu rosto." },
+  description: "Design de sobrancelhas, brow lamination, micropigmentação e tratamentos faciais no Riacho Fundo I, DF. Avaliação individual e atendimento com horário agendado.",
+  openGraph: { type: "website", locale: "pt_BR", siteName: "Liliane Ramos Beauty Clinic", title: "Liliane Ramos | Especialista em sobrancelhas e estética facial", description: "Design de sobrancelhas, brow lamination, micropigmentação e tratamentos faciais no Riacho Fundo I, DF." },
 };
 export const viewport: Viewport = { themeColor: "#b94955" };
 

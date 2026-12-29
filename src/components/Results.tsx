@@ -73,7 +73,7 @@ export function Results() {
       <div className="flex flex-col justify-center overflow-clip py-24 lg:sticky lg:top-0 lg:min-h-svh lg:pb-8 lg:pt-24">
         <div className="wrap flex flex-wrap items-end justify-between gap-x-10 gap-y-5">
           <div>
-            <MaskTitle className="text-[clamp(3.5rem,6.4vw,6.5rem)]" lines={[{ text: "Feito aqui, visto de perto" }]} />
+            <MaskTitle className="text-[clamp(3.5rem,6.4vw,6.5rem)]" lines={[{ text: "Resultados em detalhe" }]} />
           </div>
           <a className="link mb-2 py-1 font-medium" href={site.instagram} target="_blank" rel="noopener noreferrer">{site.handle}</a>
         </div>

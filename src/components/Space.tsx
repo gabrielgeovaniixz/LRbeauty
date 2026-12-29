@@ -30,9 +30,9 @@ export function Space() {
           <motion.svg viewBox="0 0 1127 1280" className="absolute inset-0 h-full w-full motion-reduce:hidden" style={{ opacity: drawn }}><Led d={LED_ROOM} progress={line} scale={1.5} /></motion.svg>
         </motion.div>
         <div aria-hidden className="absolute inset-x-0 bottom-0 h-[62%] bg-linear-to-t from-[#1d0b0d]/85 to-transparent lg:h-full lg:bg-[radial-gradient(60%_75%_at_90%_100%,rgba(29,11,13,.9),rgba(29,11,13,.55)_45%,transparent)]" />
-        <div className="wrap absolute inset-x-0 bottom-0 pb-12 text-white lg:pb-14">
-          <MaskTitle className="text-[clamp(3.4rem,6.6vw,7rem)] lg:ml-[46%]" lines={[{ text: "Pode entrar," }, { text: "a luz já acende" }]} />
-          <p className="mt-5 max-w-[26rem] text-lg leading-relaxed lg:ml-[46%]">A linha de luz está na parede da clínica, no Riacho Fundo I. Ela sai do espelho e sobe pelo corredor.</p>
+        <div className="wrap absolute inset-x-0 bottom-0 pb-24 text-white lg:pb-14">
+          <MaskTitle className="text-[clamp(3.4rem,6.6vw,7rem)] lg:ml-[46%]" lines={[{ text: "Beleza, cuidado" }, { text: "e bem-estar" }]} />
+          <p className="mt-5 max-w-[26rem] text-lg leading-relaxed lg:ml-[46%]">Um espaço acolhedor no Riacho Fundo I, preparado para oferecer conforto e atenção individual em cada atendimento.</p>
         </div>
       </div>
     </section>
